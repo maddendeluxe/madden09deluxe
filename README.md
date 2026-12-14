@@ -25,7 +25,7 @@ Downloads
 
 | Files  | Link |
 | ------------- | ------------- |
-| Latest Release | [Link](https://github.com/maddendeluxe/madden09deluxe/releases/tag/v0.6.1-beta)  |
+| Latest Release | [Link](https://github.com/maddendeluxe/madden09deluxe/releases/tag/v0.7-beta)  |
 | Delta Patcher  | [Link](https://github.com/marco-calautti/DeltaPatcher/releases/tag/v3.1.6)  |
 | mymc | [Link](http://www.csclub.uwaterloo.ca:11068/mymc/) |
 | Texture Download Tool | [Link](https://github.com/maddendeluxe/maddendeluxe-textures-downloader-v2/releases/tag/v2.0.1) |
@@ -33,13 +33,13 @@ Downloads
 
 | Roster Files | Link |
 | ------------- | ------------- |
-| Latest Rosters .max File | [Link](https://github.com/maddendeluxe/madden09deluxe/releases/download/v0.6.1-beta/SLUS-21770.Madden.NFL.Rost.Rost1.3687467E.max) |
-| Latest Rosters Memcard | [Link](https://github.com/maddendeluxe/madden09deluxe/releases/download/v0.6.1-beta/M09Deluxe-September.ps2) |
+| Latest Rosters .max File | [Link]() |
+| Latest Rosters Memcard | [Link]() |
 | Draft Classes | [Link](https://www.mediafire.com/file/ij7frr01x9q4r1q/M09_Deluxe_Draft_Classes.zip/file)|
 
-| Widescreen Fix | Link |
+| Cheats | Link |
 | ------------- | ------------- |
-| Pnach |[Link](https://www.mediafire.com/file/mxyviksvv4nmb9z/Madden_09_Widescreen_PNACH.zip/file)|
+| Cheat Files |[Link](https://www.mediafire.com/folder/hog77hf1krkoc/Cheats)|
 
 
 JSGME Mods
@@ -105,4 +105,9 @@ pick6 - Creator of the grass/turf used in this mod
 
 elguapo - Creator of tools used to create this mod (Madden Xtreme DB Editor)
 
+Parlett316 - Historical stats, historical team names, modern schedule 
+
+Ellis - Franchise tweaks
+
+datmanmadden59x - Dynamic kickoff and RB1/RB2 slider help
 
