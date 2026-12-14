@@ -29,7 +29,7 @@ Downloads
 | Delta Patcher  | [Link](https://github.com/marco-calautti/DeltaPatcher/releases/tag/v3.1.6)  |
 | mymc | [Link](http://www.csclub.uwaterloo.ca:11068/mymc/) |
 | Texture Download Tool | [Link](https://github.com/maddendeluxe/maddendeluxe-textures-downloader-v2/releases/tag/v2.0.1) |
-| Compatible Emulators | [Link](https://github.com/ncaanext/emulator-archive) |
+| Compatible Emulators | [Link](https://github.com/ncaanext/emulator-archive/tree/main/_NEXT27_EMULATORS) |
 
 | Roster Files | Link |
 | ------------- | ------------- |
